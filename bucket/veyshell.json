@@ -1,0 +1,38 @@
+{
+    "version": "2.5.3",
+    "description": "SSH and SFTP client for Windows with tabbed terminals, port forwarding and live server metrics.",
+    "homepage": "https://veyshell.tech/",
+    "license": "GPL-3.0-only",
+    "notes": "Use scoop update veyshell to upgrade this copy. Veyra.exe is the internal executable name.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/1atex/VeyShell/releases/download/v2.5.3/Veyra-2.5.3-Windows-x64.zip",
+            "hash": "5c6eb70de9e0b60fecd3468ca7037d4f4e2504a3e4bbf50948e909be06b9e589"
+        }
+    },
+    "bin": [
+        [
+            "Veyra.exe",
+            "veyshell"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Veyra.exe",
+            "VeyShell"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/1atex/VeyShell"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/1atex/VeyShell/releases/download/v$version/Veyra-$version-Windows-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/Veyra-$version-SHA256.txt"
+        }
+    }
+}
