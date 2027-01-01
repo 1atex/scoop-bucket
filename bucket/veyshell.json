@@ -1,13 +1,13 @@
 {
-    "version": "2.6.3",
+    "version": "2.6.4",
     "description": "SSH, SFTP, RDP, VNC and Telnet in tabs for Windows, with server monitoring and optional encrypted profile sync.",
     "homepage": "https://veyshell.tech/",
     "license": "GPL-3.0-only",
     "notes": "Use scoop update veyshell to upgrade this copy. Veyra.exe is the internal executable name.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1atex/VeyShell/releases/download/v2.6.3/Veyra-2.6.3-Windows-x64.zip",
-            "hash": "2d501af9a1cdcdfb8cd71a8081790b777a5ff7c06be4dfb5e51ed5f55ee5b06a"
+            "url": "https://github.com/1atex/VeyShell/releases/download/v2.6.4/Veyra-2.6.4-Windows-x64.zip",
+            "hash": "af3a465a4823dc1c0a1dcd84cc2bf05afd4cab5a8e39196b9cd646726d764ae9"
         }
     },
     "bin": [
